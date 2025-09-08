@@ -75,6 +75,6 @@ By completing this project, the following outcomes are expected:
 
 ## 📂 Repository Structure  
 ```bash
-02_dual_ultrasonic_theremin/
+arduino_dual_theremin/
 ├── dual_ultrasonic_theremin.ino   # Arduino source code
 ├── README.md                      # Project documentation (this file)
