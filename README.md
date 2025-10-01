@@ -1,7 +1,7 @@
 # Dual-Ultrasonic Theremin with Adaptive Signal Processing and Scale Quantization  
 
 ## Objectives  
-The objective of this project is to design and implement a **gesture-controlled electronic musical instrument**, inspired by the classical theremin, using **dual ultrasonic sensors** and an **Arduino Uno**. Unlike a simple pitch–distance mapping, this implementation integrates signal processing and music theory concepts to provide a more rigorous and musically coherent experience. Specifically, the project aims to:  
+The objective of this project is to design and implement a gesture-controlled electronic musical instrument, inspired by the classical theremin, using dual ultrasonic sensors** and an Arduino Uno. Unlike a simple pitch–distance mapping, this implementation integrates signal processing and music theory concepts to provide a more rigorous and musically coherent experience. Specifically, the project aims to:  
 
 - Demonstrate contactless musical control using ultrasonic distance sensors.  
 - Apply **moving average filtering** to reduce noise in sensor readings.  
